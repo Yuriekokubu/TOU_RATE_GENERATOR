@@ -2420,32 +2420,7 @@
                 // อยู่ด้านบน, เปลี่ยนกลับเป็นแบบเต็ม
                 floatingDropdown.classList.remove('scrolled');
             }
-        });
-
-        // ========================================================= SNOWFLAKE EFFECT
-
-        function createSnowflake() {
-            const snow = document.createElement("div");
-            snow.classList.add("snowflake");
-            snow.textContent = "❄";
-
-            // random position
-            snow.style.left = Math.random() * 100 + "vw";
-            snow.style.fontSize = (Math.random() * 10 + 10) + "px";
-            snow.style.opacity = Math.random();
-            snow.style.animationDuration = (Math.random() * 5 + 5) + "s";
-
-            document.body.appendChild(snow);
-
-            // remove when finished
-            setTimeout(() => {
-                snow.remove();
-            }, 10000);
-        }
-
-        // generate snowflakes
-        setInterval(createSnowflake, 150);
-
+        })
     </script>
 </body>
 
